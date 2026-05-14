@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="management.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2> Student Management UI</h2>
+
+        <!-- Input Form -->
+        <form id="studentForm">
+            <input type="text" id="name" placeholder="Student Name" required>
+            <input type="number" id="age" placeholder="Age" required>
+            <input type="text" id="course" placeholder="Course" required>
+            <button type="submit" id="addBtn">Add Student</button>
+        </form>
+
+        <!-- Display Table -->
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+                <!-- Students Render Here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="management.js"></script>
+</body>
+</html>
